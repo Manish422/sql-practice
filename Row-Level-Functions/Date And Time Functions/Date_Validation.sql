@@ -1,0 +1,8 @@
+-- DATE VALIDATION
+
+SELECT 
+ISDATE('123') DateCheck,
+ISDATE(2025-08-20) DateCheck2,
+ISDATE(2025) Datecheck3,
+ISDATE('2025-08-15') datecheck4,
+ISDATE('15-08-2025') datecheck5
